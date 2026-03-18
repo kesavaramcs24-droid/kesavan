@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local vs Remote Repository</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef2f7;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        background: white;
+        width: 300px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .local {
+        border-top: 6px solid #3498db;
+    }
+
+    .remote {
+        border-top: 6px solid #e67e22;
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    ul {
+        text-align: left;
+    }
+
+    .workflow {
+        margin-top: 40px;
+        font-size: 18px;
+    }
+
+    .box {
+        display: inline-block;
+        padding: 15px 25px;
+        margin: 10px;
+        border-radius: 8px;
+        color: white;
+    }
+
+    .local-box {
+        background: #3498db;
+    }
+
+    .remote-box {
+        background: #e67e22;
+    }
+
+    .arrow {
+        font-size: 24px;
+        margin: 0 10px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<h1>Local vs Remote Repository (Distributed Agile Team)</h1>
+
+<div class="container">
+
+    <div class="card local">
+        <h2>Local Repository</h2>
+        <ul>
+            <li>Stored on developer’s machine</li>
+            <li>Works offline</li>
+            <li>Fast commits and changes</li>
+            <li>Private workspace</li>
+            <li>Supports independent feature development</li>
+        </ul>
+    </div>
+
+    <div class="card remote">
+        <h2>Remote Repository</h2>
+        <ul>
+            <li>Hosted on cloud/server</li>
+            <li>Shared by entire team</li>
+            <li>Requires internet</li>
+            <li>Supports collaboration & code review</li>
+            <li>Acts as central source of truth</li>
+        </ul>
+    </div>
+
+</div>
+
+<div class="workflow">
+    <h2>Workflow in Agile Team</h2>
+    <div>
+        <span class="box local-box">Local Repo</span>
+        <span class="arrow">⬆ Push</span>
+        <span class="box remote-box">Remote Repo</span>
+    </div>
+    <div>
+        <span class="box remote-box">Remote Repo</span>
+        <span class="arrow">⬇ Pull</span>
+        <span class="box local-box">Local Repo</span>
+    </div>
+</div>
+
+</body>
+</html>
