@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local vs Remote Repository</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef2f7;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        background: white;
+        width: 300px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .local {
+        border-top: 6px solid #3498db;
+    }
+
+    .remote {
+        border-top: 6px solid #e67e22;
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    ul {
+        text-align: left;
+    }
+
+    .workflow {
+        margin-top: 40px;
+        font-size: 18px;
+    }
+
+    .box {
+        display: inline-block;
+        padding: 15px 25px;
+        margin: 10px;
+        border-radius: 8px;
+        color: white;
+    }
+
+    .local-box {
+        background: #3498db;
+    }
+
+    .remote-box {
+        background: #e67e22;
+    }
+
+    .arrow {
+        font-size: 24px;
+        margin: 0 10px;
+    }
+
+</style>
+</head>
+</html>
